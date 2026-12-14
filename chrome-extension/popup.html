@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FloatAI Companion</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="brand">
+          <div class="logo">✦</div>
+          <span class="title">FloatAI</span>
+        </div>
+        <span id="status-badge" class="badge">Checking...</span>
+      </header>
+
+      <label class="label" for="selected-text">Selected Text</label>
+      <textarea
+        id="selected-text"
+        rows="5"
+        placeholder="Highlight text on the webpage or paste text here..."
+      ></textarea>
+
+      <div class="actions">
+        <button id="btn-explain" class="btn primary" type="button">Explain Selected Text</button>
+        <button id="btn-search" class="btn secondary" type="button">Search Selected Text</button>
+      </div>
+
+      <p id="feedback" class="feedback"></p>
+    </div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

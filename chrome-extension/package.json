@@ -1,0 +1,13 @@
+{
+  "name": "floatai-chrome-extension",
+  "version": "1.0.0",
+  "description": "Send selected webpage text to FloatAI Desktop Assistant",
+  "private": true,
+  "scripts": {
+    "build": "tsc && node copy-static.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.303",
+    "typescript": "^5.7.3"
+  }
+}

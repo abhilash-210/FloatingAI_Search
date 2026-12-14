@@ -1,0 +1,19 @@
+# Environment variables (never commit real API keys)
+.env
+.env.local
+
+# Dependencies
+node_modules/
+chrome-extension/node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+chrome-extension/dist/
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
